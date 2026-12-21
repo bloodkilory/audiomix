@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <!-- Soft Hot Pink radial studio resonance behind the active harmonic bar -->
+    <path android:pathData="M25.75,20 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="25.75"
+                android:centerY="20"
+                android:gradientRadius="12"
+                android:type="radial">
+                <item android:color="#4DFF3D8B" android:offset="0.0" />
+                <item android:color="#1AFF3D8B" android:offset="0.55" />
+                <item android:color="#00FF3D8B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Bar 1: Soft ice-periwinkle harmonic lead-in -->
+    <path
+        android:fillColor="#95AEF2"
+        android:pathData="M8.5,15.5 A1.8,1.8 0 0,1 10.3,17.3 V22.7 A1.8,1.8 0 0,1 6.7,22.7 V17.3 A1.8,1.8 0 0,1 8.5,15.5 Z" />
+    <!-- Bar 2: Crisp pure white rising wave -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14.25,11 A1.8,1.8 0 0,1 16.05,12.8 V27.2 A1.8,1.8 0 0,1 12.45,27.2 V12.8 A1.8,1.8 0 0,1 14.25,11 Z" />
+    <!-- Bar 3: Crisp pure white master peak -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,7 A1.8,1.8 0 0,1 21.8,8.8 V31.2 A1.8,1.8 0 0,1 18.2,31.2 V8.8 A1.8,1.8 0 0,1 20,7 Z" />
+    <!-- Bar 4: Signature Hot Pink active resonance bar -->
+    <path
+        android:fillColor="#FF3D8B"
+        android:pathData="M25.75,11.5 A1.8,1.8 0 0,1 27.55,13.3 V26.7 A1.8,1.8 0 0,1 23.95,26.7 V13.3 A1.8,1.8 0 0,1 25.75,11.5 Z" />
+    <!-- Bar 5: Luminous pink harmonic echo -->
+    <path
+        android:fillColor="#FF82B8"
+        android:pathData="M31.5,15.5 A1.8,1.8 0 0,1 33.3,17.3 V22.7 A1.8,1.8 0 0,1 29.7,22.7 V17.3 A1.8,1.8 0 0,1 31.5,15.5 Z" />
+</vector>

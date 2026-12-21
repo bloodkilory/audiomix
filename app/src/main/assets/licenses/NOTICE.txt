@@ -1,0 +1,14 @@
+Audio Workbench uses unmodified shared libraries for MP3 encoding.
+
+Android LAME JNI 1.0.9
+Copyright Alexey Kuznetsov and contributors
+GNU Lesser General Public License v3.0
+Source: https://gitlab.com/axet/android-lame
+Release: https://repo.maven.apache.org/maven2/com/github/axet/lame/1.0.9/
+
+LAME 3.100
+Copyright the LAME project contributors
+GNU Library General Public License v2 or later
+Source: https://sourceforge.net/projects/lame/files/lame/3.100/
+Android build source: https://gitlab.com/axet/android-lame/-/tree/master/liblame
+Release: https://repo.maven.apache.org/maven2/com/github/axet/liblame/3.100/

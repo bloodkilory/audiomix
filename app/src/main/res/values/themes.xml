@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">音轨工坊</string>
+    <color name="icon_background">#0F1B3D</color>
+    <style name="WorkbenchBase" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorPrimary">#0F1B3D</item>
+        <item name="android:colorPrimaryDark">#0B132B</item>
+        <item name="android:colorAccent">#FF3D8B</item>
+        <item name="android:windowBackground">#0B132B</item>
+        <item name="android:statusBarColor">#0B132B</item>
+        <item name="android:navigationBarColor">#0B132B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorBackground">#0B132B</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#99AAD4</item>
+    </style>
+    <style name="WorkbenchTheme" parent="@style/WorkbenchBase" />
+</resources>

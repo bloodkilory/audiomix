@@ -1,0 +1,21 @@
+# Android / Gradle build outputs
+.gradle/
+/build/
+app/build/
+local.properties
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Local APK export copies & signing keys
+apk/
+*.jks
+*.keystore
+
+# IDE & OS metadata
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
