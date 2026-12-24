@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="音轨工坊 App Icon">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#152554"/>
+      <stop offset="55%" stop-color="#0F1B3D"/>
+      <stop offset="100%" stop-color="#0A1229"/>
+    </linearGradient>
+    <radialGradient id="badgeGlow" cx="50%" cy="44%" r="50%">
+      <stop offset="0%" stop-color="#223A7E" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#13224F" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0F1B3D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF3D8B" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#FF3D8B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FF3D8B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Smooth continuous squircle shell -->
+  <path fill="url(#bgGrad)" stroke="#304885" stroke-width="2"
+        d="M80,2 C132,2 158,28 158,80 C158,132 132,158 80,158 C28,158 2,132 2,80 C2,28 28,2 80,2 Z"/>
+  <circle cx="80" cy="80" r="56" fill="url(#badgeGlow)"/>
+  <g transform="translate(30, 30) scale(2.5)">
+    <circle cx="25.75" cy="20" r="12.5" fill="url(#pinkGlow)"/>
+    <path fill="#95AEF2" d="M8.5,15.5 A1.8,1.8 0 0,1 10.3,17.3 V22.7 A1.8,1.8 0 0,1 6.7,22.7 V17.3 A1.8,1.8 0 0,1 8.5,15.5 Z"/>
+    <path fill="#FFFFFF" d="M14.25,11 A1.8,1.8 0 0,1 16.05,12.8 V27.2 A1.8,1.8 0 0,1 12.45,27.2 V12.8 A1.8,1.8 0 0,1 14.25,11 Z"/>
+    <path fill="#FFFFFF" d="M20,7 A1.8,1.8 0 0,1 21.8,8.8 V31.2 A1.8,1.8 0 0,1 18.2,31.2 V8.8 A1.8,1.8 0 0,1 20,7 Z"/>
+    <path fill="#FF3D8B" d="M25.75,11.5 A1.8,1.8 0 0,1 27.55,13.3 V26.7 A1.8,1.8 0 0,1 23.95,26.7 V13.3 A1.8,1.8 0 0,1 25.75,11.5 Z"/>
+    <path fill="#FF82B8" d="M31.5,15.5 A1.8,1.8 0 0,1 33.3,17.3 V22.7 A1.8,1.8 0 0,1 29.7,22.7 V17.3 A1.8,1.8 0 0,1 31.5,15.5 Z"/>
+  </g>
+</svg>
