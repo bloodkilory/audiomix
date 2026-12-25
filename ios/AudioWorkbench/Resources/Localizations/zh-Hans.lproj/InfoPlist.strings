@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "音轨工坊";
+"NSMicrophoneUsageDescription" = "音轨工坊需要使用麦克风，将您的人声录制到本机离线多轨时间轴上。";
+"NSPhotoLibraryUsageDescription" = "音轨工坊仅会读取您所选取的照片视频，在本机离线提取音频轨道。";

@@ -1,0 +1,107 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "F7A29C14",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : true,
+      "internalID" : "6849000101",
+      "localizations" : [
+        {
+          "description" : "Unlock unlimited tracks, Smart Blend auto-ducking, precision per-track volume & trim, and lossless WAV/FLAC export.",
+          "displayName" : "AudioWorkbench Pro",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "解鎖無限多軌混編、智能融合人聲閃避、精確單軌調音與無損 WAV/FLAC 匯出。",
+          "displayName" : "音軌工坊 Pro",
+          "locale" : "zh_TW"
+        },
+        {
+          "description" : "解锁无限多轨混编、智能融合动态闪避、精确单轨调音与无损 WAV/FLAC 导出。",
+          "displayName" : "音轨工坊 Pro",
+          "locale" : "zh_CN"
+        },
+        {
+          "description" : "無制限トラック、スマートブレンド自動ダッキング、精密な個別音量調整、ロスレスWAV/FLAC書き出しを解放。",
+          "displayName" : "AudioWorkbench Pro",
+          "locale" : "ja"
+        },
+        {
+          "description" : "무제한 트랙 믹싱, 스마트 블렌드 자동 덕킹, 정밀 트랙별 볼륨 및 무손실 WAV/FLAC 내보내기 잠금 해제.",
+          "displayName" : "AudioWorkbench Pro",
+          "locale" : "ko"
+        }
+      ],
+      "productID" : "com.xtt.audioworkbench.pro",
+      "referenceName" : "AudioWorkbench Pro Lifetime Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Export"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Bubble"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "AudioWorkbench";
+"NSMicrophoneUsageDescription" = "AudioWorkbench usa el micrófono para grabar pistas de voz localmente sin conexión.";
+"NSPhotoLibraryUsageDescription" = "AudioWorkbench accede solo a los videos seleccionados para extraer su audio en el dispositivo.";

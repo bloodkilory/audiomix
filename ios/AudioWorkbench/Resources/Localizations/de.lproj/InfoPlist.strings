@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "AudioWorkbench";
+"NSMicrophoneUsageDescription" = "AudioWorkbench nutzt das Mikrofon, um Sprachspuren lokal und offline aufzunehmen.";
+"NSPhotoLibraryUsageDescription" = "AudioWorkbench greift nur auf ausgewählte Videos zu, um deren Tonspur lokal zu extrahieren.";

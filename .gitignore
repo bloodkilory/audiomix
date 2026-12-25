@@ -19,3 +19,10 @@ apk/
 *.iml
 .DS_Store
 Thumbs.db
+
+# iOS build artifacts & generated store screenshots
+ios/DerivedData/
+ios/build/
+*.xcarchive
+*.ipa
+docs/appstore-screenshots/

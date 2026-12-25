@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "AudioWorkbench";
+"NSMicrophoneUsageDescription" = "AudioWorkbench utilise le micro pour enregistrer des pistes vocales hors ligne sur votre chronologie.";
+"NSPhotoLibraryUsageDescription" = "AudioWorkbench accède aux vidéos sélectionnées uniquement pour en extraire l’audio en local.";

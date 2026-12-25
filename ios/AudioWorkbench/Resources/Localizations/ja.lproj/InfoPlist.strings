@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "AudioWorkbench";
+"NSMicrophoneUsageDescription" = "オフラインのマルチトラックに音声を直接録音するため、マイクを使用します。";
+"NSPhotoLibraryUsageDescription" = "選択した動画から端末内で音声トラックを抽出するため、写真へのアクセスを使用します。";

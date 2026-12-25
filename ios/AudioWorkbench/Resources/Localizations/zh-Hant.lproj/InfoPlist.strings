@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "音軌工坊";
+"NSMicrophoneUsageDescription" = "音軌工坊需要使用麥克風，將您的人聲錄製到本機離線多軌時間軸上。";
+"NSPhotoLibraryUsageDescription" = "音軌工坊僅會讀取您所選取的照片影片，於本機離線提取音訊軌道。";

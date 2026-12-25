@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "AudioWorkbench";
+"NSMicrophoneUsageDescription" = "O AudioWorkbench usa o microfone para gravar faixas de voz offline na sua linha do tempo.";
+"NSPhotoLibraryUsageDescription" = "O AudioWorkbench acessa apenas os vídeos escolhidos para extrair o áudio localmente no dispositivo.";

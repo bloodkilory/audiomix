@@ -17,19 +17,28 @@
 
 ---
 
-## 二、Size Classes 四象限自适应方案
+## 二、三形态差异化架构（iPhone vs iPhone Duo vs iPad）
 
-严格依据 `@Environment(\.horizontalSizeClass)` 与 `@Environment(\.verticalSizeClass)` 布局，不按设备类型写死：
+严格遵循 Apple 官方 [Designing for iOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ios)、[Designing for iPhone Duo](https://developer.apple.com/design/human-interface-guidelines/designing-for-iphone-duo)（2026-09-09 新增）与 [Designing for iPadOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados)，三类设备呈现**职责一致、形态各异**的原生体验：
 
-1. **Compact Width × Regular Height（iPhone 竖屏 / iPad 窄分屏）**
-   - 单列纵向滚动：顶部工程时间线卡 → 智能融合条 → 片头/片尾静音并排（大动态字体下自动 `VStack` 堆叠）→ 多轨波形区。
-   - 底部悬浮 Liquid Glass 录音/导入双按钮条。
-2. **Compact Width × Compact Height（小屏 iPhone 横屏）**
-   - 紧凑播控条：时间码与播放按钮同排显示，片头/片尾与智能融合合并为横向可滚动紧凑工具条，把超过 60% 的垂直高度留给多轨波形编辑区。
-3. **Regular Width × Compact Height（大屏 iPhone 横屏 / iPad 矮宽窗口）**
-   - 左右分栏（约 36% / 64%）：左侧固定工程时间线播控 + 智能融合 + 片头/片尾静音，右侧独立滚动多轨波形时间轴。
-4. **Regular Width × Regular Height（iPad 全屏 / 宽分屏）**
-   - 双栏专业工作台：左侧控制面板（工程总控、智能融合、片头/片尾静音、选中音轨快捷信息），右侧宽幅多轨波形时间轴，充分利用宽屏精细拖动与裁剪精度，正文与表单区约束最大可读宽度。
+### 1. Classic iPhone（经典单屏）
+- **竖屏（Compact × Regular）**：顶部水平导航栏 + 单列纵向滚动（智能融合条 → 工程时间线卡 → 片头/片尾静音 → 多轨波形区）+ 底部拇指热区悬浮 Liquid Glass 录音/导入双胶囊；次级任务走 `.medium`/`.large` Sheets。
+- **横屏（Compact × Compact / Regular × Compact）**：紧凑双栏（左侧主控、右侧波形列表）+ 精简居中悬浮捕获胶囊。
+
+### 2. iPhone Duo（折叠双屏，iOS 27.1+）
+- **原生侧边垂直工具栏（Vertical Controls）**：所有工具栏项统一采用标准 `Label(title, systemImage:)` + `ToolbarItemGroup` + `.visibilityPriority(.high / .low)` + `ToolbarOverflowMenu`，绝不在工具栏放自定义 View。当处于外屏（`466×678 pt` 宽矮屏）或内屏横屏（`toolbarVerticalEdge != nil`）时，系统自动将工具栏移至侧边垂直排布；此时「开始录音」「导入音视频」也直接整合进垂直侧栏，**取消底部厚栏以最大化宝贵的纵向波形高度**。
+- **折痕感知双区编排（`ArrangementView(.split)` + `DeviceHinge` + `ReservedRegion`）**：
+  - **外屏闭合**：垂直侧栏 + 单列紧凑主控与波形；
+  - **内屏展开**：主区（多轨波形时间轴）与辅区（时间线总控 + 智能融合 + 静音）沿中轴对称双栏并排；
+  - **半折姿态（Book / Tabletop 桌放，`hinge.status == .partiallyOpen`）**：`ArrangementView` 自动沿物理折痕将画面一分为二——上方/左侧专注波形时间轴展示，下方/右侧化身为桌面级混音控制台，零按钮、滑块或波形跨越折痕。
+
+### 3. iPad（大屏专业工作台，iPadOS）
+- **最小化模态弹层（Minimize Modals）**：在常规宽屏（`horizontalSizeClass == .regular && verticalSizeClass == .regular && toolbarVerticalEdge == nil`）下，呈现 **iPadOS 专属三区专业工作台**（绝不照搬 iPhone Duo 侧边垂直栏）：
+  1. **顶部始终水平专业工具栏**：直接外显导出、录音、导入、检查器开关（`sidebar.trailing`）、Pro 与设置，并附带硬件键盘快捷键（`Space` 播放/暂停、`⌘R` 录音、`⌘E` 导出、`⌘I` 检查器）。
+  2. **左侧主控与内联智能融合栏（330–350 pt）**：工程时间线播控 + 片头/片尾静音 + **直接内联展开的智能融合开关与每轨角色切换芯片**（无需弹窗）。
+  3. **中央宽幅多轨波形画布**：超大时间轴精调区，支持触控、触控板与 Apple Pencil 精细裁剪移位。
+  4. **右侧原生 `.inspector(isPresented:)` 音轨检查器**：点击任意音轨即可在右侧直接实时调节 `0%–200%`（`+6 dB`）单轨音量滑块、静音/复位、毫秒级精确裁剪、单轨试听、重命名与删除——全程不中断主时间轴视线！
+- **iPad 窄分屏 / Slide Over（`horizontalSizeClass == .compact`）**：无缝退回单列布局 + Sheets，保持 100% 功能等价。
 
 ---
 

@@ -1,0 +1,91 @@
+name: AudioWorkbench
+options:
+  bundleIdPrefix: com.xtt
+  deploymentTarget:
+    iOS: "18.0"
+  xcodeVersion: "16.0"
+  defaultConfig: Debug
+  developmentLanguage: en
+  knownRegions:
+    - en
+    - zh-Hant
+    - zh-Hans
+    - ja
+    - ko
+    - de
+    - fr
+    - es
+    - es-419
+    - pt-BR
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: Y7BEK497A8
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1,2"
+    SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: "NO"
+    ENABLE_USER_SCRIPT_SANDBOXING: "YES"
+    ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    INFOPLIST_KEY_CFBundleDisplayName: AudioWorkbench
+    GENERATE_INFOPLIST_FILE: "NO"
+
+targets:
+  AudioWorkbench:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: AudioWorkbench
+        excludes:
+          - "**/*.md"
+          - "Resources/**"
+      - path: AudioWorkbench/Resources/Assets.xcassets
+      - path: AudioWorkbench/Resources/Localizations
+        type: group
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.xtt.audioworkbench
+        PRODUCT_NAME: AudioWorkbench
+        INFOPLIST_FILE: AudioWorkbench/App/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+        SWIFT_EMIT_LOC_STRINGS: "YES"
+    scheme:
+      testTargets:
+        - AudioWorkbenchTests
+        - AudioWorkbenchUITests
+      storeKitConfiguration: AudioWorkbench.storekit
+
+  AudioWorkbenchTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: AudioWorkbenchTests
+      - path: AudioWorkbench.storekit
+        buildPhase: resources
+    dependencies:
+      - target: AudioWorkbench
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.xtt.audioworkbench.tests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/AudioWorkbench.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AudioWorkbench"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+
+  AudioWorkbenchUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: AudioWorkbenchUITests
+    dependencies:
+      - target: AudioWorkbench
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.xtt.audioworkbench.uitests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_TARGET_NAME: AudioWorkbench
