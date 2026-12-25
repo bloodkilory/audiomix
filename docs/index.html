@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AudioWorkbench — Offline Multi-Track Audio Editor &amp; Mixer</title>
+  <meta name="description" content="Pure native offline multi-track audio recorder, trimmer, mixer, and vocal ducking studio for iPhone, iPad, and Android.">
+  <style>
+    :root {
+      --bg: #0a1128;
+      --surface: #121d40;
+      --border: #253870;
+      --text: #ffffff;
+      --muted: #a8b8de;
+      --accent: #ff3d8b;
+      --cyan: #38d6ff;
+      --r-card: 22px;
+      --r-btn: 999px;
+    }
+    @supports (corner-shape: squircle) {
+      :root { --r-card: 34px; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 22px 72px; }
+    .hero { display: flex; align-items: center; gap: 18px; margin-bottom: 24px; }
+    .hero img { width: 68px; height: 68px; border-radius: 16px; corner-shape: squircle; }
+    h1 { margin: 0; font-size: clamp(1.75rem, 3.6vw, 2.3rem); letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin: 4px 0 0; font-size: 1rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      corner-shape: squircle;
+      padding: 24px;
+      margin: 18px 0;
+    }
+    h2 { margin: 0 0 12px; font-size: 1.15rem; color: #fff; }
+    ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    li { margin: 8px 0; }
+    strong { color: #fff; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: var(--r-btn);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { border: 1px solid var(--border); color: #fff; background: rgba(255,255,255,0.04); }
+    footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <img src="assets/app-icon.svg" alt="AudioWorkbench Icon">
+      <div>
+        <h1>AudioWorkbench</h1>
+        <p class="sub">100% Offline Multi-Track Audio Recorder, Trimmer &amp; Vocal Mixer for iPhone &amp; iPad</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Core Capabilities</h2>
+      <ul>
+        <li><strong>Multi-Source Timeline:</strong> Record voice tracks, import audio files, or extract audio directly from videos in Files or Photos at 44.1 kHz stereo.</li>
+        <li><strong>Non-Destructive Visual Trimming:</strong> Drag trim handles with grayed-out ghost waveform preview so original audio always stays recoverable.</li>
+        <li><strong>Smart Blend (Pro):</strong> Local offline vocal/BGM classification with real-time sidechain auto-ducking and presence EQ in both preview and export.</li>
+        <li><strong>Precision Edit &amp; Volume (Pro):</strong> Individual track volume up to 200% (+6 dB), quick mute, soft-clip limiter, and millisecond-exact numeric inputs.</li>
+        <li><strong>Studio Export:</strong> Free M4A (AAC 256 kbps) export &amp; sharing, plus Pro lossless 16-bit WAV, lossless FLAC, and selected-track submix export.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Support &amp; FAQ</h2>
+      <ul>
+        <li><strong>Where is my audio stored?</strong> Strictly on your device. AudioWorkbench never uploads recordings or files to any server.</li>
+        <li><strong>How do I restore my Pro purchase?</strong> Open Settings inside AudioWorkbench (or the Upgrade screen) and tap <em>Restore Purchases</em> using the same Apple Account.</li>
+        <li><strong>Need help or found a bug?</strong> Contact us at <a href="mailto:bloodkilory@sina.com">bloodkilory@sina.com</a> or open an issue on <a href="https://github.com/bloodkilory/audiomix/issues">GitHub</a>.</li>
+      </ul>
+      <div class="links">
+        <a class="btn btn-primary" href="privacy.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="https://github.com/bloodkilory/audiomix">Source &amp; Releases</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 AudioWorkbench · Kun Yang. All audio processing happens locally on device.
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+{
+  "en-US": {
+    "name": "AudioWorkbench: Track Mixer",
+    "subtitle": "Multi-Track Voice & BGM Editor",
+    "keywords": "audio,trim,cut,recorder,podcast,ducking,video,extract,wav,flac,m4a,sound,studio,gain,offline,clip",
+    "promotionalText": "Record, trim, and mix multi-track audio 100% offline. Auto-duck background music under vocals and export clean M4A, WAV, or FLAC masters.",
+    "description": "AudioWorkbench is a fast, pure-native offline multi-track audio studio built for iPhone and iPad. Record voice tracks, import audio files, or extract sound directly from videos onto one visual timeline—with zero accounts, zero uploads, and zero subscriptions.\n\nFREE FEATURES — READY OUT OF THE BOX\n• Unlimited Voice Recording: Capture clear local voice tracks with live level metering.\n• Audio & Video Import: Bring in audio from Files or extract audio tracks straight from Photos videos at 44.1 kHz stereo.\n• Non-Destructive Visual Trimming: Drag trim handles with a grayed-out ghost preview of trimmed and recoverable audio—your original recording is never altered.\n• Timeline Positioning & Silence Padding: Slide clips cleanly along the timeline and add precise head or tail silence.\n• Real-Time Multi-Track Preview: Mix and audition up to 2 simultaneous tracks with an interactive overview waveform scrubber.\n• Custom-Named M4A Export & Share: Export clean 256 kbps AAC (M4A) audio and share straight via AirDrop, Messages, or Files.\n\nAUDIOWORKBENCH PRO — ONE-TIME $2.99 LIFETIME UNLOCK\n• Unlimited Multi-Track Mixing: Layer 3, 5, or 10+ voice, music, and video-extracted tracks together.\n• Smart Blend Auto-Ducking: Offline acoustic detection separates vocals from background music, smoothly lowering BGM (~10 dB) while you speak and lifting naturally during pauses, paired with vocal clarity EQ.\n• Precision Edit & 200% Per-Track Volume: Dial individual track gain up to +6 dB with soft-clip limiting, one-tap mute, 100% magnetic snap, and millisecond-exact numeric trim inputs.\n• Lossless WAV, FLAC & Submix Export: Export studio-grade 16-bit WAV, lossless FLAC, or selected tracks only.\n\nDESIGNED FOR IPHONE & IPAD\n• Adapts smoothly across iPhone portrait/landscape and iPad split-view studio layouts.\n• Supports Dark Mode, Light Mode, and Dynamic Type accessibility sizes.\n• 100% Private & Offline: Your recordings and projects never leave your device."
+  },
+  "zh-Hant": {
+    "name": "音軌工坊：多軌音訊混音剪輯",
+    "subtitle": "錄音剪裁、影片提音與人聲閃避",
+    "keywords": "音頻,剪輯,混音,配音,播客,背景音樂,去雜音,合併,轉檔,音量放大,WAV,FLAC,M4A,離線,聲波,剪歌",
+    "promotionalText": "純原生離線多軌音訊工作台：錄音、匯入與影片提音同軸編輯，支援置灰無損裁剪、智能人聲閃避，以及 M4A/WAV/FLAC 匯出。",
+    "description": "音軌工坊（AudioWorkbench）是專為 iPhone 與 iPad 打造的純原生離線多軌音訊剪輯與混音工作台。無論製作播客旁白、影片配音或音樂疊加，皆可在一條時間軸上直覺完成，全程無需聯網、無廣告、無訂閱。\n\n免費功能即開即用\n• 無限次麥克風錄音：即時顯示錄音電平與計時，輕鬆錄製清晰人聲。\n• 音訊匯入與影片提音：從「檔案」匯入常見音訊，或直接從「照片」影片提取立體聲軌。\n• 所見即所得置灰裁剪：拖動兩端把柄即可非破壞性裁剪，待裁切區即時置灰預覽，隨時可拉回復原。\n• 雙軌同軸混編與靜音調節：免費支援最多 2 條音軌同軸編輯、拖動移位及片頭／片尾靜音微調。\n• 即時試聽與 M4A 一鍵分享：自訂檔名匯出高音質 M4A（AAC 256 kbps），直傳 AirDrop、LINE 或儲存至檔案。\n\n音軌工坊 Pro — 一次買斷終身解鎖（US$2.99）\n• 無限多軌混編：自由疊加 3 條以上錄音、音樂與影片提取音軌。\n• 智能融合（Smart Blend）：本機離線聲學辨識人聲與背景樂，說話時平滑壓低配樂約 10 dB、停頓自然回升，並提升人聲清晰度。\n• 精確剪輯與 200% 獨立調音：單軌 0%–200%（+6 dB）柔和限幅調音、單軌靜音與毫秒級起止數值輸入。\n• 無損 WAV / FLAC 與選區匯出：解鎖無壓縮 16-bit WAV、無損 FLAC 及僅匯出所選音軌。\n\n原生態工藝與隱私承諾\n• 完整適配 iPhone 橫豎屏、iPad 雙欄工作台、深淺外觀與動態字體。\n• 100% 本機離線運算，所有錄音與工程檔案絕不上傳雲端。"
+  },
+  "zh-Hans": {
+    "name": "音轨工坊：多轨音频混音剪辑",
+    "subtitle": "录音裁剪、视频提音与人声闪避",
+    "keywords": "音频,编辑,混音,配音,播客,背景音乐,合并,转码,音量增强,WAV,FLAC,M4A,离线,波形,剪歌,铃声",
+    "promotionalText": "纯原生离线多轨音频工作台：录音、导入与视频提音同轴编辑，支持置灰无损裁剪、智能人声闪避及 M4A/WAV/FLAC 导出。",
+    "description": "音轨工坊（AudioWorkbench）是专为 iPhone 与 iPad 打造的纯原生离线多轨音频剪辑与混音工具。录音、导入音乐与视频提取人声落在同一条时间轴上，零账号、零上传、无订阅。\n\n免费功能开箱即用\n• 无限次麦克风录音：实时电平与计时反馈，轻松录制清晰人声。\n• 音频导入与视频提音：从“文件”导入音频，或从“照片”视频直接提取立体声音轨。\n• 所见即所得置灰裁剪：拖动两端把柄即可非破坏性裁剪，待裁切与可恢复区域置灰可见。\n• 双轨混编与片头片尾静音：免费支持最多 2 条音轨同轴移位、实时混音试听与静音调节。\n• 自定义文件名导出 M4A：导出 256 kbps AAC（M4A）音频并一键分享或保存至文件。\n\n音轨工坊 Pro — 一次买断终身解锁（US$2.99）\n• 无限多轨混编：同时叠加 3 条及以上人声、配乐与视频音轨。\n• 智能融合（Smart Blend）：本地离线识别人声与背景音乐，说话时平滑压低伴奏约 10 dB、停顿自然回升，并增强人声清晰度。\n• 精确剪辑与 200% 单轨调音：支持单轨 0%–200%（+6 dB）防削波调音、单轨静音与毫秒级数值输入。\n• 无损 WAV / FLAC 与选区导出：支持无压缩 16-bit WAV、无损 FLAC 及仅导出所选音轨。\n\n100% 离线隐私保护\n• 全面适配 iPhone 竖横屏、iPad 双栏工作台、深浅模式与动态字体。\n• 所有录音、编辑与导出均在设备本地完成，不上传任何音频数据。"
+  },
+  "ja": {
+    "name": "AudioWorkbench：音声編集・ミキサー",
+    "subtitle": "マルチトラック録音・動画音声抽出・ダッキング",
+    "keywords": "オーディオ,カット,トリミング,合成,ポッドキャスト,BGM,ナレーション,音量,WAV,FLAC,M4A,オフライン,波形,結合",
+    "promotionalText": "完全オフラインのマルチトラック音声スタジオ。録音・動画からの音声抽出・非破壊トリム・BGM自動ダッキング・WAV/FLAC書き出しに対応。",
+    "description": "AudioWorkbenchは、iPhone・iPad向けの純ネイティブ・完全オフライン対応マルチトラック音声編集＆ミキサーです。マイク録音、音声読み込み、動画からの音声抽出を1つのタイムラインで直感的に合成できます。\n\n無料機能\n• 無制限のマイク録音（リアルタイムレベルメーター付き）\n• ファイル・写真アプリの動画からステレオ音声を抽出\n• 非破壊の波形トリミング（カット部分をグレー表示でいつでも復元可能）\n• 最大2トラックの同時ミックス、位置調整、冒頭・末尾の無音設定\n• リアルタイム試聴＆M4A（AAC 256 kbps）書き出し・共有\n\nAudioWorkbench Pro（買い切り $2.99・月額課金なし）\n• 無制限のマルチトラック編集（3トラック以上を自由に重ね合わせ）\n• スマートブレンド自動ダッキング：声とBGMをローカル解析し、発話中だけBGMを滑らかに下げて声をクリアに補正\n• 精密編集＆最大200%（+6 dB）の個別音量調整、ミュート、ミリ秒単位の数値入力\n• ロスレス16-bit WAV・FLAC書き出し、選択トラックのみの個別書き出し\n\nプライバシー重視の完全オフライン設計\n• すべての録音・編集・書き出しは端末内で完結し、外部サーバーへ送信されません。"
+  },
+  "ko": {
+    "name": "AudioWorkbench: 오디오 편집·믹서",
+    "subtitle": "멀티트랙 녹음, 동영상 소리 추출, 자동 덕킹",
+    "keywords": "음성,자르기,합치기,편집기,팟캐스트,배경음악,볼륨,증폭,WAV,FLAC,M4A,오프라인,파형,더빙,나레이션",
+    "promotionalText": "100% 오프라인 멀티트랙 오디오 스튜디오. 음성 녹음, 동영상 오디오 추출, 비파괴 파형 편집, 스마트 덕킹, WAV/FLAC 내보내기 지원.",
+    "description": "AudioWorkbench는 iPhone과 iPad를 위해 제작된 순수 네이티브 오프라인 멀티트랙 오디오 편집 및 믹싱 앱입니다. 계정이나 구독 없이 한 타임라인에서 녹음, 음악 가져오기, 동영상 오디오 추출을 깔끔하게 처리하세요.\n\n무료 기능\n• 무제한 마이크 음성 녹음 (실시간 레벨 미터 제공)\n• 파일 및 사진 앱 동영상에서 스테레오 오디오 트랙 즉시 추출\n• 비파괴 파형 자르기 (잘릴 구간이 회색으로 미리 보여 언제든 복원 가능)\n• 최대 2개 트랙 동시 믹싱, 위치 이동, 시작·끝 무음 조절\n• 실시간 미리듣기 및 M4A(AAC 256 kbps) 내보내기·공유\n\nAudioWorkbench Pro (1회 결제 평생 소장 $2.99)\n• 무제한 멀티트랙 믹싱 (3개 이상 보컬·음악·영상 트랙 자유 조합)\n• 스마트 블렌드 자동 덕킹: 오프라인 음향 분석으로 목소리가 나올 때 배경음악을 부드럽게 낮추고 음성 선명도를 높여줍니다\n• 정밀 편집 및 트랙별 0%–200%(+6 dB) 볼륨 조절, 음소거, 밀리초 단위 자르기\n• 무손실 16-bit WAV, FLAC 내보내기 및 선택한 트랙만 개별 내보내기\n\n100% 오프라인 개인정보 보호\n• 모든 녹음과 오디오 프로젝트는 기기 내부에서만 처리됩니다."
+  },
+  "de-DE": {
+    "name": "AudioWorkbench: Audio-Mixer",
+    "subtitle": "Mehrspur-Editor & Auto-Ducking",
+    "keywords": "ton,schneiden,trimmen,rekorder,podcast,stimme,musik,video,extrahieren,wav,flac,m4a,offline,studio",
+    "promotionalText": "100 % Offline-Mehrspur-Audiostudio für iPhone & iPad: Aufnehmen, schneiden, Ton aus Videos extrahieren, Auto-Ducking und WAV/FLAC-Export.",
+    "description": "AudioWorkbench ist ein nativer, vollständig offline arbeitender Mehrspur-Audio-Editor für iPhone und iPad. Kombiniere Sprachaufnahmen, Musikdateien und extrahierten Videoton auf einer übersichtlichen Timeline — ohne Konto, ohne Cloud-Upload und ohne Abo.\n\nKOSTENLOSE FUNKTIONEN\n• Unbegrenzte Sprachaufnahmen mit Live-Pegelanzeige\n• Audio-Import aus Dateien & Tonextraktion aus Fotos-Videos in 44,1 kHz Stereo\n• Zerstörungsfreies Trimmen mit ausgegrauter Vorschau aller wiederherstellbaren Bereiche\n• Bis zu 2 gleichzeitige Spuren verschieben, mischen und Stille vorn/hinten ergänzen\n• Echtzeit-Vorschau sowie M4A-Export (AAC 256 kbit/s) mit eigenem Dateinamen\n\nAUDIOWORKBENCH PRO — EINMALKAUF (2,99 $)\n• Unbegrenzte Spuren gleichzeitig mischen (3, 5 oder 10+ Spuren)\n• Smart Blend Auto-Ducking: Lokale Stimmerkennung senkt Hintergrundmusik beim Sprechen sanft ab und verstärkt die Sprachverständlichkeit\n• Präzisionsschnitt & 200 % (+6 dB) Spurlautstärke mit Soft-Limiter, Stummschaltung und Millisekunden-Eingabe\n• Verlustfreier 16-Bit-WAV- und FLAC-Export sowie Export ausgewählter Spuren\n\n100 % PRIVAT & OFFLINE\n• Alle Aufnahmen und Projekte bleiben ausschließlich auf deinem Gerät."
+  },
+  "fr-FR": {
+    "name": "AudioWorkbench : Mixeur Audio",
+    "subtitle": "Éditeur Multipiste et Ducking",
+    "keywords": "son,couper,rogner,enregistreur,podcast,voix,musique,vidéo,extraire,wav,flac,m4a,studio,volume",
+    "promotionalText": "Studio audio multipiste 100 % hors ligne pour iPhone et iPad : enregistrez, rognez, extrayez le son des vidéos et exportez en M4A, WAV ou FLAC.",
+    "description": "AudioWorkbench est un éditeur et mixeur audio multipiste natif, 100 % hors ligne, conçu pour iPhone et iPad. Enregistrez votre voix, importez de la musique ou extrayez l’audio de vos vidéos sur une seule chronologie — sans compte ni abonnement.\n\nFONCTIONS GRATUITES\n• Enregistrement vocal illimité avec vumètre en direct\n• Import depuis Fichiers et extraction audio depuis vos vidéos Photos (stéréo 44,1 kHz)\n• Rognage non destructif avec aperçu grisé des zones coupées ou récupérables\n• Mixage jusqu’à 2 pistes simultanées, positionnement libre et silences début/fin\n• Écoute en temps réel et export M4A (AAC 256 kbps) prêt à partager\n\nAUDIOWORKBENCH PRO — ACHAT UNIQUE À VIE (2,99 $)\n• Mixage multipiste illimité (3 pistes et plus)\n• Smart Blend Auto-Ducking : détection vocale locale abaissant la musique lorsque vous parlez, avec égalisation de clarté\n• Édition précise & volume individuel jusqu’à 200 % (+6 dB), muet rapide et saisie au millième de seconde\n• Export WAV 16 bits et FLAC sans perte, plus export des pistes sélectionnées\n\n100 % HORS LIGNE ET RESPECTUEUX DE LA VIE PRIVÉE\n• Vos enregistrements ne quittent jamais votre iPhone ou iPad."
+  },
+  "es-ES": {
+    "name": "AudioWorkbench: Editor Audio",
+    "subtitle": "Mezclador Multipista y Voz",
+    "keywords": "sonido,cortar,recortar,grabadora,podcast,música,vídeo,extraer,wav,flac,m4a,offline,estudio,volumen",
+    "promotionalText": "Estudio multipista 100 % sin conexión para iPhone y iPad: graba voz, extrae audio de vídeos, aplica auto-ducking y exporta en M4A, WAV o FLAC.",
+    "description": "AudioWorkbench es un editor y mezclador de audio multipista nativo y 100 % sin conexión para iPhone y iPad. Combina grabaciones de voz, música y audio extraído de vídeos en una sola línea de tiempo sin cuentas ni suscripciones.\n\nFUNCIONES GRATUITAS\n• Grabación de voz ilimitada con medidor de nivel en tiempo real\n• Importación de audio y extracción de sonido desde vídeos de Fotos o Archivos\n• Recorte no destructivo con vista previa atenuada para recuperar cualquier tramo\n• Mezcla de hasta 2 pistas simultáneas, desplazamiento y silencio inicial/final\n• Preescucha en vivo y exportación M4A (AAC 256 kbps) con nombre personalizado\n\nAUDIOWORKBENCH PRO — PAGO ÚNICO DE POR VIDA (2,99 $)\n• Pistas ilimitadas en el mismo proyecto\n• Smart Blend Auto-Ducking: detección acústica local que atenúa la música al hablar y realza la claridad vocal\n• Edición precisa y volumen individual hasta 200 % (+6 dB) con limitador suave y precisión al milisegundo\n• Exportación WAV 16 bits y FLAC sin pérdida, además de exportar solo pistas seleccionadas\n\n100 % PRIVADO Y SIN CONEXIÓN\n• Todo el procesamiento ocurre localmente en tu dispositivo."
+  },
+  "es-MX": {
+    "name": "AudioWorkbench: Editor Audio",
+    "subtitle": "Mezclador Multipista y Voz",
+    "keywords": "sonido,cortar,recortar,grabadora,podcast,música,video,extraer,wav,flac,m4a,offline,estudio,volumen",
+    "promotionalText": "Estudio multipista 100 % sin conexión para iPhone y iPad: graba voz, extrae audio de videos, aplica auto-ducking y exporta en M4A, WAV o FLAC.",
+    "description": "AudioWorkbench es un editor y mezclador de audio multipista nativo y 100 % sin conexión para iPhone y iPad. Combina grabaciones de voz, música y audio extraído de videos en una sola línea de tiempo sin cuentas ni suscripciones.\n\nFUNCIONES GRATUITAS\n• Grabación de voz ilimitada con medidor de nivel en tiempo real\n• Importación de audio y extracción de sonido desde videos de Fotos o Archivos\n• Recorte no destructivo con vista previa atenuada para recuperar cualquier tramo\n• Mezcla de hasta 2 pistas simultáneas, desplazamiento y silencio inicial/final\n• Preescucha en vivo y exportación M4A (AAC 256 kbps) con nombre personalizado\n\nAUDIOWORKBENCH PRO — PAGO ÚNICO DE POR VIDA (2,99 $)\n• Pistas ilimitadas en el mismo proyecto\n• Smart Blend Auto-Ducking: detección acústica local que atenúa la música al hablar y realza la claridad vocal\n• Edición precisa y volumen individual hasta 200 % (+6 dB) con limitador suave y precisión al milisegundo\n• Exportación WAV 16 bits y FLAC sin pérdida, además de exportar solo pistas seleccionadas\n\n100 % PRIVADO Y SIN CONEXIÓN\n• Todo el procesamiento ocurre localmente en tu dispositivo."
+  },
+  "pt-BR": {
+    "name": "AudioWorkbench: Mixer de Áudio",
+    "subtitle": "Editor Multifaixa e Auto-Duck",
+    "keywords": "som,cortar,gravador,podcast,voz,música,vídeo,extrair,wav,flac,m4a,offline,estúdio,volume,mixagem",
+    "promotionalText": "Estúdio multifaixa 100% offline para iPhone e iPad: grave voz, extraia áudio de vídeos, aplique auto-ducking e exporte em M4A, WAV ou FLAC.",
+    "description": "AudioWorkbench é um editor e mixer de áudio multifaixa nativo e 100% offline para iPhone e iPad. Junte gravações de voz, músicas e áudio extraído de vídeos em uma única linha do tempo — sem conta, sem nuvem e sem assinatura.\n\nRECURSOS GRATUITOS\n• Gravação de voz ilimitada com medidor de nível ao vivo\n• Importação de áudio e extração de som de vídeos das Fotos ou Arquivos\n• Corte não destrutivo com prévia esmaecida para recuperar trechos quando quiser\n• Mixagem de até 2 faixas simultâneas, posicionamento e silêncio inicial/final\n• Prévia em tempo real e exportação M4A (AAC 256 kbps) com nome personalizado\n\nAUDIOWORKBENCH PRO — COMPRA ÚNICA VITALÍCIA (US$ 2,99)\n• Faixas ilimitadas no mesmo projeto\n• Smart Blend Auto-Ducking: detecção acústica local que reduz a música durante a fala e destaca a clareza vocal\n• Edição precisa e volume individual até 200% (+6 dB) com limitador suave e precisão em milissegundos\n• Exportação WAV 16-bit e FLAC sem perdas, além de exportar somente faixas selecionadas\n\n100% PRIVADO E OFFLINE\n• Todo o processamento acontece localmente no seu dispositivo."
+  }
+}
